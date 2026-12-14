@@ -29,10 +29,10 @@ A lightweight Safari userscript for macOS that customizes the video title font a
 ### 4. Add & Activate the Script
 1. While on YouTube in Safari, click the **Userscripts** icon in the top toolbar and select **Open Extension Page**.
 
-   ![Select Open Extension Page from the Safari toolbar](images/open-extension-page.png)
+   ![Select Open Extension Page from the Safari toolbar](./open-extension-page.png)
 
 2. In the editor that opens, click the **`+`** button and choose **New JS** (or **New Javascript**).
-3. Copy the code from [`youtube-title-font.user.js`](./youtube-title-font.user.js) and paste it into the editor, replacing the default template.
+3. Copy the code from [`YouTube-Title-Font-Plugin.js`](./YouTube-Title-Font-Plugin.js) and paste it into the editor, replacing the default template.
 4. Make sure the `CUSTOM_FONT` line matches the exact font family name shown in **Font Book**.
 5. Press **Cmd + S** (or click **Save**).
 6. Refresh your YouTube tab (**Cmd + R**) — and boom, you're done!
