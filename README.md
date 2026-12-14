@@ -8,6 +8,12 @@ A lightweight Safari userscript for macOS that customizes the video title font a
 
 ---
 
+## Before vs. After
+
+![YouTube Video Title Font Fix - Before and After Comparison](./before-after.jpeg)
+
+---
+
 ## Installation Guide
 
 ### 1. Install the Userscripts Extension
