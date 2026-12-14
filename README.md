@@ -7,9 +7,11 @@ A lightweight Safari userscript for macOS that customizes the video title font a
 - **Shorts Description Panel** — video title inside the expanded description drawer
 
 
+
 ## Before vs. After
 
 ![YouTube Video Title Font Fix - Before and After Comparison](./before-and-after.jpeg)
+
 
 
 ## Installation Guide
