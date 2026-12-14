@@ -41,7 +41,7 @@ A lightweight Safari userscript for macOS that customizes the video title font a
 
 ## Using a Different Font
 
-To switch to any other font installed on your Mac, open **Font Book**, copy the exact font family name, and update line 13 in the script:
+To switch to any other font installed on your Mac, open **Font Book**, copy the exact font family name, and update line 14 in the script:
 
 ```javascript
 const CUSTOM_FONT = '"Your Font Name", serif';
