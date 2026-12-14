@@ -28,8 +28,8 @@ A lightweight Safari userscript for macOS that customizes the video title font a
 ### 3. Download & Install the Font in Font Book
 > **Important:** You must install the font on your Mac first—otherwise, Safari won't recognize the font name and the script will fall back to a default font.
 
-1. Download the custom font by **[clicking here](https://github.com/napp-3r/YouTube-Video-Title-Font-Fix-for-Safari-MacOS/blob/main/YouTubeSansDarkMedium.otf)**, or by downloading it manually from the repository.
-2. Double-click the `YouTubeSansDarkMedium.otf` font file in your Finder and click **Install Font** in the preview window (or drag the font files directly into the **Font Book** app).
+1. Download the custom font by **[clicking here](https://github.com/napp-3r/YouTube-Video-Title-Font-Fix-for-Safari-MacOS/blob/main/YouTubeSansDarkMedium.otf)**, selecting the `...` in the top right corner and selecting `Download`.
+2. Once downloaded, double-click the `YouTubeSansDarkMedium.otf` font file in your Finder and click **Install Font** in the preview window (or drag the font files directly into the **Font Book** app).
 3. *(Optional)* If Safari was already open, quit (**Cmd + Q**) and reopen Safari so it detects the newly installed font. Feel free to skip this step if it works for you right away.
 
 ### 4. Add & Activate the Script
